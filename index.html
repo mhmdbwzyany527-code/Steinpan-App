@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steinpan — Nantoris Chat</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="avatar">N</div>
+      <div>
+        <div class="title">Nantoris</div>
+        <div class="sub">Gemini • آمن عبر Proxy</div>
+      </div>
+    </div>
+    <div class="actions">
+      <select id="model">
+        <option value="gemini-1.5-flash" selected>gemini-1.5-flash</option>
+        <option value="gemini-1.5-pro">gemini-1.5-pro</option>
+      </select>
+      <button id="clear" title="مسح">مسح</button>
+    </div>
+  </header>
+
+  <main class="chat">
+    <ul id="msgs" class="msgs"></ul>
+    <form id="form" class="composer">
+      <textarea id="input" placeholder="اكتب رسالة… (Enter للإرسال، Shift+Enter لسطر جديد)" autocomplete="off"></textarea>
+      <button id="send" class="send" type="submit">إرسال</button>
+    </form>
+  </main>
+
+  <footer class="foot">Steinpan © <span id="year"></span> — يعمل عبر Vercel Proxy</footer>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
